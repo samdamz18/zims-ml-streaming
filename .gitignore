@@ -1,0 +1,44 @@
+# ── Confidential Data ─────────────────────────────
+datasets/
+*.csv
+
+# ── Trained Models (contain patterns from confidential data) ──
+models/
+*.pkl
+*.joblib
+
+# ── Prediction Outputs ────────────────────────────
+output/
+*.json
+
+# ── Python ────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Jupyter Notebooks (checkpoints) ───────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Environments ──────────────────────────────────
+.env
+.venv
+env/
+venv/
+ENV/
+
+# ── OS ────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
