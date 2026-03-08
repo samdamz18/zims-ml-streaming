@@ -10,7 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="YOUR_MEDIUM_ARTICLE_LINK">📖 Read the full write-up on Medium</a>
+  <a href="https://medium.com/@ojo.samuel.adedamola/classifying-128-million-financial-transactions-63ba864c0c9e">📖 Read the full write-up on Medium</a>
+</p>
+
+---
+
+<p align="center">
+  <img src="images/medium_preview.png" width="600" alt="ZIMS ML Image Preview"/>
 </p>
 
 ---
@@ -291,7 +297,8 @@ MIT License — see `LICENSE` for details.
 
 ## ✍️ Author
 
-**[Your Name]**
-Data Scientist · [LinkedIn](YOUR_LINKEDIN) · [Medium](YOUR_MEDIUM)
+**Samuel Ojo**
+**#codewithsam**
+Data Scientist · [LinkedIn](https://www.linkedin.com/in/samuel-adedamola-ojo/) · [Medium](https://medium.com/@ojo.samuel.adedamola/classifying-128-million-financial-transactions-63ba864c0c9e)
 
 *If this project helped you, a ⭐ on GitHub goes a long way!*
