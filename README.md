@@ -16,7 +16,7 @@
 ---
 
 <p align="center">
-  <img src="images/medium_preview.png" width="600" alt="ZIMS ML Image Preview"/>
+  <img src="images/medium_preview.png" width="1080" alt="ZIMS ML Image Preview"/>
 </p>
 
 ---
